@@ -1,5 +1,5 @@
 ### Цель проекта (измеримая, SMART)
-TODO
+Создать мобильную 3D игру, представляющую из себя сражения магов, в которой реализованы 4 ключевые функциональности (Single player mode, Multi player mode, Spells и Social features) и которая удовлетворяет нефункциональным требованиям из [спецификации](https://docs.google.com/document/d/1zfhtPectwxMU7rtHZamU2w2gFYyZSBPyuhssZwtIEjI/edit?usp=sharing).
 
 ### Ключевые требования
 TODO
