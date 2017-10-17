@@ -1,5 +1,3 @@
-# Welcome to the blackout-imaginary wiki!
-
 ### Цель проекта (измеримая, SMART)
 TODO
 
