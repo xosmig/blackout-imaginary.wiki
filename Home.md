@@ -18,5 +18,5 @@ TODO
 ### Основные информационные ресурсы проекта
 * [Pivotal Tracker](https://www.pivotaltracker.com/projects/2116639)
 * [Требования проекта](https://docs.google.com/document/d/1zfhtPectwxMU7rtHZamU2w2gFYyZSBPyuhssZwtIEjI/edit?usp=sharing)
-* [Риски проекта](https://docs.google.com/document/d/1CZLUol8JvxfCKcs6siksWdUZ5w7H6ZHjFKbTwD1mr7w/edit?usp=sharing)
+* [Планировка проекта](https://docs.google.com/document/d/1CZLUol8JvxfCKcs6siksWdUZ5w7H6ZHjFKbTwD1mr7w/edit?usp=sharing)
 
