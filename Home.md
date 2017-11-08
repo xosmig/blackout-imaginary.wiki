@@ -35,9 +35,12 @@
 Суммарный бюджет: 93480$
 
 ### Основные информационные ресурсы проекта
-* [Pivotal Tracker](https://www.pivotaltracker.com/projects/2116639)
 * [Требования проекта](https://docs.google.com/document/d/1zfhtPectwxMU7rtHZamU2w2gFYyZSBPyuhssZwtIEjI/edit?usp=sharing)
-* [Декомпозиция проекта](https://docs.google.com/document/d/1CZLUol8JvxfCKcs6siksWdUZ5w7H6ZHjFKbTwD1mr7w/edit?usp=sharing)
-* [Планировка проекта](https://drive.google.com/file/d/0B_cl2usS8HYBMGhrMy0xcy1ST3c/view?usp=sharing)
 * [Риски проекта](https://docs.google.com/document/d/1Dncvaue31RKLjp3vqMKbSm-M1JEUtcek_3MKmiWTU9s/edit?usp=sharing)
 * [Screen-flow](https://pp.userapi.com/c621700/v621700354/32f2d/5_yzbFr75cQ.jpg)
+
+### Планирование и оценка проекта
+* [Pivotal Tracker](https://www.pivotaltracker.com/projects/2116639)
+* [Декомпозиция проекта](https://docs.google.com/document/d/1CZLUol8JvxfCKcs6siksWdUZ5w7H6ZHjFKbTwD1mr7w/edit?usp=sharing)
+* [Планировка проекта](https://drive.google.com/file/d/0B_cl2usS8HYBMGhrMy0xcy1ST3c/view?usp=sharing)
+* [Оценка эффективности работы](https://docs.google.com/document/d/1zsvcqcISsfXdfIApiJVoDSBlHL0iWVsfD8ITrfV_zSg/edit?usp=sharing)
