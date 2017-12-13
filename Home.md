@@ -26,6 +26,7 @@
 * [Pivotal Tracker](https://www.pivotaltracker.com/projects/2116639)
 * [Декомпозиция проекта](https://docs.google.com/document/d/1CZLUol8JvxfCKcs6siksWdUZ5w7H6ZHjFKbTwD1mr7w/edit?usp=sharing)
 * [Планировка проекта](https://drive.google.com/file/d/0B_cl2usS8HYBMGhrMy0xcy1ST3c/view?usp=sharing)
+* [Тест план проекта](https://docs.google.com/document/d/1yxuPrLeM_iYgawQNQItBWiwni5Wh3ENgAQ0nCmYIv7U/edit?usp=sharing)
 
 ### Дизайн проекта
 * [Screen-flow](https://pp.userapi.com/c621700/v621700354/32f2d/5_yzbFr75cQ.jpg)
